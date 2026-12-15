@@ -1,0 +1,1 @@
+[{"command":["python3","-m","py_compile","src/hello.py"],"inputs":["src/hello.py","src/util.py"],"name":"compile hello.py"},{"command":["python3","-m","py_compile","src/util.py"],"inputs":["src/util.py"],"name":"compile util.py"}]
